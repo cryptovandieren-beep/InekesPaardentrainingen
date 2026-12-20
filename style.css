@@ -1009,10 +1009,12 @@ h2 em {
   font-size: 10px;
 }
 
-.footer-legal summary {
+.footer-legal summary,
+.footer-legal summary a {
   width: fit-content;
   cursor: pointer;
   color: #68645c;
+  text-decoration: none;
 }
 
 .footer-legal details p {
@@ -1093,6 +1095,7 @@ h2 em {
 
   .menu-toggle {
     display: flex;
+    min-height: 44px;
     align-items: center;
     gap: 10px;
     padding: 9px 0 9px 9px;
@@ -1143,12 +1146,18 @@ h2 em {
   }
 
   .nav-links a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
     padding: 12px 0;
     border-bottom: 1px solid #eee9e1;
     font-size: 13px;
   }
 
   .nav-links .nav-contact {
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
     width: fit-content;
     margin-top: 12px;
     padding: 9px 14px;
@@ -1247,6 +1256,15 @@ h2 em {
   .training-card {
     min-height: 255px;
     padding: 23px;
+  }
+
+  .training-card .text-link,
+  .story-back-link {
+    min-height: 44px;
+  }
+
+  .training-card .text-link {
+    padding-block: 8px;
   }
 
   .pricing-grid {
@@ -1714,7 +1732,7 @@ body {
 
     .training-detail-photo-wrap {
         width: calc(100% - 12px);
-        height: clamp(130px, 24svh, 200px);
+        height: clamp(150px, 28svh, 220px);
         margin-inline: auto;
     }
 
@@ -1747,12 +1765,12 @@ body {
 
     .training-detail-page .training-detail-copy > p:not(.eyebrow, .lead) {
         margin-bottom: 8px;
-        font-size: 11px;
-        line-height: 1.5;
+        font-size: 12px;
+        line-height: 1.55;
     }
 
     .training-detail-cta {
-        min-height: 42px;
+        min-height: 44px;
         margin-top: 4px;
     }
 
@@ -1796,12 +1814,12 @@ body {
     }
 
     .training-detail-page .training-detail-copy > p:not(.eyebrow, .lead) {
-        font-size: 10px;
-        line-height: 1.4;
+        font-size: 12px;
+        line-height: 1.5;
     }
 
     .training-detail-cta {
-        min-height: 38px;
+        min-height: 44px;
     }
 }
 
@@ -2119,10 +2137,14 @@ body {
     }
 
     .story-actions .button {
-        min-height: 38px;
+        min-height: 44px;
+        flex: 1;
+        justify-content: center;
         gap: 6px;
         padding-inline: 10px;
         font-size: 10px;
+        white-space: normal;
+        text-align: center;
     }
 
     .story-intro {
@@ -2355,13 +2377,13 @@ body.training-detail-page.groundwork-detail-page {
 
 @media (max-width: 640px) {
     .groundwork-detail-page .training-detail-photo-wrap .about-photo {
-        height: clamp(130px, 24svh, 200px);
+        height: clamp(150px, 28svh, 220px);
     }
 }
 
 @media (max-width: 640px) and (max-height: 600px) {
     .groundwork-detail-page .training-detail-photo-wrap .about-photo {
-        height: clamp(110px, 20svh, 130px);
+        height: clamp(140px, 24svh, 160px);
     }
 }
 
@@ -2458,5 +2480,65 @@ body.training-detail-page.obstacle-detail-page {
     .obstacle-detail-page .training-detail-copy > p.obstacle-detail-copy {
         font-size: 14px;
         line-height: 1.65;
+    }
+}
+
+@media (max-width: 640px) {
+    .text-link,
+    .training-detail-actions .text-link {
+        min-height: 44px;
+        align-items: center;
+    }
+
+    .footer-links a,
+    .footer-bottom a,
+    .footer-legal summary,
+    .footer-legal summary a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+}
+
+@media (max-width: 360px) {
+    .training-detail-page .site-header .navigation {
+        min-height: 64px;
+    }
+
+    .training-detail-page .brand .brand-symbol,
+    header.scrolled .brand .brand-symbol {
+        width: 44px;
+        height: 44px;
+    }
+
+    .training-detail-page .brand .brand-wordmark,
+    header.scrolled .brand .brand-wordmark {
+        width: 96px;
+        max-width: 34vw;
+    }
+
+    .training-detail-actions {
+        gap: 4px;
+    }
+
+    .training-detail-actions .text-link {
+        min-height: 44px;
+        align-items: center;
+        font-size: 8.5px;
+    }
+
+    .footer-links a,
+    .footer-bottom a,
+    .footer-legal summary,
+    .footer-legal summary a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .footer-links {
+        width: 100%;
+        justify-content: flex-start;
+        margin-left: 0;
     }
 }
