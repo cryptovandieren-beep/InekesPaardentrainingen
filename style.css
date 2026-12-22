@@ -176,10 +176,6 @@ h2 em {
   color: var(--brown);
 }
 
-.nav-contact span {
-  margin-left: 7px;
-}
-
 .menu-toggle {
   display: none;
 }
@@ -372,11 +368,6 @@ h2 em {
   font-family: var(--serif);
   font-size: 14px;
   line-height: 1.5;
-}
-
-.caption-mark {
-  color: #9f896a;
-  font-size: 22px;
 }
 
 .about-copy h2,
